@@ -19,11 +19,11 @@ Fernway is an invented name with its own mark, colors and wording. The page foll
 
 ## AI tools
 
-Claude researched the existing tracker and wrote the code, copy, tests and first draft of this README.
+I picked the problem. Claude researched the existing tracker, suggested problems to choose from, and wrote the code, copy, tests and this README.
 
-**TODO (Niket): the rules I follow when working with an agent.**
+**My rules when working with an agent:** I decide which accounts it can use, and it asks me before it deletes anything.
 
-**TODO (Niket): one AI output I kept, changed or threw out, and why.**
+**One AI output I kept, and two I threw out:** Claude suggested three problems: silence after applying, comparing saved jobs, and unclear eligibility. I kept the first because it matched my own experience on Handshake, and dropped the other two.
 
 ## A choice in the code
 
