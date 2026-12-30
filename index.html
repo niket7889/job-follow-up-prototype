@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My jobs | Fernway prototype</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" data-stub="Home"><span class="mark" aria-hidden="true"></span>Fernway</a>
+  <nav aria-label="Main">
+    <button data-stub="Explore">Explore</button>
+    <button class="on" aria-current="page" id="navJobs">Jobs</button>
+    <button data-stub="Events">Events</button>
+    <button data-stub="Employers">Employers</button>
+    <button data-stub="Messages">Messages</button>
+  </nav>
+  <span class="avatar" id="avatar"></span>
+</header>
+<div class="label">Prototype with made-up data</div>
+<main>
+  <section class="left">
+    <h1>My jobs</h1>
+    <div id="banner"></div>
+    <div class="tabs" role="group" aria-label="Filter by stage" id="tabs"></div>
+    <div id="list" aria-live="polite"></div>
+  </section>
+  <aside class="panel" id="panel" aria-label="Job details"></aside>
+</main>
+<footer class="demo">
+  <span>Demo date: <b id="today"></b></span>
+  <button id="skip">Skip ahead 3 days</button>
+  <button id="reset">Start over</button>
+</footer>
+<div id="toast" role="status"></div>
+<script src="rules.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
